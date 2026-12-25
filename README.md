@@ -1,4 +1,4 @@
-# Nidrika demo store
+# SRP Mattress demo store
 
 A static site: no build step, no database, no API keys.
 
@@ -15,13 +15,13 @@ A static site: no build step, no database, no API keys.
 
 ## Change things
 
-- Products, prices, coupons, cities and FAQ: `data.js`
+- Products, prices, coupons, cities, vendor, dealership and query form choices, and FAQ: `data.js`
 - Colours and fonts: top of `style.css`
-- Brand name: search for `nidrika` in `index.html`, `app.js` and `viewer.js`. It is also printed on the mattresses in `img/`, so new images are needed for another brand.
+- Logo: `img/srp-logo.webp`. Brand name: search for `SRP` in `index.html` and `app.js`. Browser tab icon: `img/srp-icon.png`.
 
 ## What is only a demo
 
-Cart, orders, stock, coupons, sign-in and admin are saved in the visitor's own browser. Nobody else sees them. No payment is taken and no email or WhatsApp message is sent. The admin page has no login. A live store needs a server, a database, staff login and a payment gateway.
+Cart, orders, stock, coupons, vendor and dealership applications, queries, sign-in and admin are saved in the visitor's own browser. Nobody else sees them. No payment is taken and no email or WhatsApp message is sent. The admin page has no login. A live store needs a server, a database, staff login and a payment gateway.
 
 `index.html` has a `noindex` tag so that search engines skip the demo. Remove it for a real launch.
 
